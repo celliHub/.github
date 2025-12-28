@@ -1,4 +1,4 @@
-# celliHub
+# CelliHub
 
 **Cloud Consulting • Software Development • Infrastructure as Code**
 
